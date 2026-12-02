@@ -79,7 +79,9 @@ h3 { margin: 0 0 .6rem; font-size: 1.4rem; line-height: 1.25; letter-spacing: -.
 .shot img { display: block; width: 100%; height: auto; border: 1px solid #d6cfbf; border-radius: 10px; box-shadow: 0 24px 50px rgba(35,39,46,.16), 0 4px 10px rgba(35,39,46,.08); }
 .banner.style1 .shot-panel img, .spotlight.style1 .shot-panel img { position: static; object-fit: contain; }
 /* Whole-window captures keep their own rounded, transparent corners. */
-.shot.window img { border: 0; border-radius: 0; box-shadow: none; filter: drop-shadow(0 18px 26px rgba(35,39,46,.18)) drop-shadow(0 1px 3px rgba(35,39,46,.22)); }
+/* Window shots carry their own shadow in the image (a CSS drop-shadow filter left gray corners in Safari).
+   The image is padded 4% left and right, 2% above and 7% below for it; the negative margins put the window back on the layout box. */
+.shot.window img, .banner.style1 .shot-panel .shot.window img, .spotlight.style1 .shot-panel .shot.window img { border: 0; border-radius: 0; box-shadow: none; width: 108%; max-width: none; margin: -2% -4% -7%; }
 .shot figcaption { margin-top: .9rem; color: var(--muted); font-size: .85rem; text-align: center; }
 
 /* Spotlights (Story .spotlight.style1) */
