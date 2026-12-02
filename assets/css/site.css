@@ -23,7 +23,6 @@
   --accent-dark: #8e2c24;
   --pin: #2d4566;
   --paper: #faf6ee;
-  --panel: #efe9dc;
   --rule: #e2dccf;
   --serif: "Source Serif 4", Georgia, serif;
   --serif-italic: "Campaign Reader Serif", Georgia, serif;
@@ -89,7 +88,6 @@ h3 { margin: 0 0 .6rem; font-size: 1.4rem; line-height: 1.25; letter-spacing: -.
 .spotlight.style1 .content { width: 40%; padding: clamp(3rem, 5vw, 6rem) var(--gutter); }
 .spotlight.style1 .content p { max-width: 30rem; margin: 1.25rem 0 0; font-size: 1.13rem; }
 .spotlight.style1 .image.shot-panel { width: 60%; min-width: 0; display: flex; align-items: center; justify-content: center; padding: clamp(1.5rem, 4vw, 4.5rem); background: var(--paper); }
-.spotlight.style1.alt .image.shot-panel { background: var(--panel); }
 
 /* Details grid */
 .details { padding: clamp(4rem, 7vw, 7rem) var(--gutter); border-top: 1px solid var(--rule); }
